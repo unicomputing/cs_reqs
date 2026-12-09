@@ -21,8 +21,9 @@ def pow(s):  ## take set s, return set of subsets of s
 ## def letter_grade(grade): return 'A' <= grade <= 'F'  ## not need to be used
 
 #_ def is_C_or_up(grade): return grade in {'A','A-', 'B+','B','B-', 'C+','C'}
-def is_C_or_up(grade): return grade[0] <= 'C'
-#_ def is_D_or_up(grade): return grade[0] <= 'D'
+def is_C_or_up(grade): return grade_points[grade] >= grade_points['C']
+#_ def is_C_or_up(grade): return grade[0] <= 'C'  # wrong
+#_ def is_D_or_up(grade): return grade[0] <= 'D'  # right here
 
 # For the purpose of determining grade point average, grades are assigned
 # point values as follows:
